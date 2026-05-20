@@ -3,27 +3,17 @@
     margin: 0;
     list-style: none;
 }
-:root{
-    --btn-color: aliceblue;
-}
+
 
 header{
     padding: 20px;
     background: #e4e2e2;
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
-.logo img{
-    width: 100px;   
-}
-
-.carrinho img{
-    width: 35px;
-    height: auto;
-}
 header ul{    
-    margin-top: 10px;
     display: flex;
     gap: 1rem;
     
@@ -37,4 +27,24 @@ ul li a{
 nav ul li a:hover{
     text-transform: uppercase;
     text-decoration:underline
+}
+
+body{
+    background-color: #f3f1f1;
+}
+
+.logo img{
+    width: 100px;   
+}
+
+.carrinho img{
+    width: 35px;
+    height: auto;
+}
+
+
+
+.product-img img{
+    padding: 1vw 1vw;
+    width: 20vw;
 }
