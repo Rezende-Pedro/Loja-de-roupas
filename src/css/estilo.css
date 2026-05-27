@@ -159,3 +159,54 @@ h2{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
 }
+
+.Product-container-carrinho{
+    align-items: center;
+    justify-content: center;
+    margin-top: 4vw;
+    
+}
+
+.head-carrinho{
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    gap: 20vw;
+    
+}
+
+
+.content-produto-carrinho{
+    margin-left: 22.4vw;
+    margin-top: 1vw;
+    display: flex;  
+    gap: 10px;  
+}
+
+.product-img-carrinho img{
+    width: 4vw;
+    height: auto;
+}
+
+.produtc-name-carrinho{
+    font-weight: bold;
+    font-size: 14px ;
+}
+.inf-product{
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+.btn-quantidade{
+    margin-left: 7.7vw;
+    width: 80px;
+    height: 30px;
+}
+
+.valor-compra{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 19.6vw;
+    font-weight: bolder;
+}
